@@ -25,6 +25,9 @@
 Also create a port group name 480-WAN and under virtual switch add the new one you just created. In the end it should look similar to this:
 <img width="1392" height="635" alt="image" src="https://github.com/user-attachments/assets/8a0884e8-7846-4b15-8c4f-479ba040fbbf" />
 
+## Creating VM
+*Through the ESXI dashboard create the VM and use all the speciifcation in the video, at tthe end it should look like this:
+<img width="1384" height="695" alt="image" src="https://github.com/user-attachments/assets/a14643c3-b491-49e3-9992-4834f24311a5" />
 
 
 
